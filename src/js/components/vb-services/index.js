@@ -194,7 +194,7 @@ class VBServices extends HTMLElement {
     const service = {
       id: $uid(),
       name: $escapeHtml(name.value),
-      link: link.value.toLowerCase()
+      link: link.value
     };
 
     this.services.push(service);
