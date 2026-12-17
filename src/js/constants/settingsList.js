@@ -18,7 +18,9 @@ export default [
           { value: 7, title: 7 },
           { value: 8, title: 8 },
           { value: 9, title: 9 },
-          { value: 10, title: 10 }
+          { value: 10, title: 10 },
+          { value: 11, title: 11 },
+          { value: 12, title: 12 }
         ]
       },
       {
