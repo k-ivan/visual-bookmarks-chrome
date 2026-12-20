@@ -206,6 +206,8 @@ class VbBookmark extends HTMLAnchorElement {
 
     if (this.hasTitle) {
       this.append(this.#createBookmarkCaption());
+    } else {
+      this.dataset.noCaption = '';
     }
 
     if (this.isDND) {

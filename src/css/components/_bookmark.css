@@ -155,6 +155,9 @@
   border-top-left-radius: inherit;
   border-top-right-radius: inherit;
 }
+.bookmark[data-no-caption] .bookmark__img {
+  border-radius: inherit;
+}
 
 .bookmark__img--logo {
   background-size: var(--bookmark-logo-size);
@@ -323,6 +326,10 @@
     visibility: visible;
     opacity: 1;
   }
+}
+.bookmark[data-no-caption] .dropzone-bookmark {
+  bottom: 0;
+  border-radius: inherit;
 }
 .bookmark:has(.has-highlight) {
   scale: 0.95;
