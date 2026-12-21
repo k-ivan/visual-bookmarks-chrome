@@ -1,0 +1,583 @@
+{
+  "ext_name": {
+    "message": "الإشارات المرجعية المرئية"
+  },
+  "ext_desc": {
+    "message": "صفحة إشارات مرجعية بسيطة بنمط الاتصال السريع، تتيح البحث وإضافة الإشارات المرجعية وتعديلها وحذفها وسحبها."
+  },
+  "default_title": {
+    "message": "الإشارات المرجعية المرئية"
+  },
+  "color_theme": {
+    "message": "سمة الألوان"
+  },
+  "dark_theme": {
+    "message": "داكنة"
+  },
+  "light_theme": {
+    "message": "فاتحة"
+  },
+  "os_theme": {
+    "message": "سمة النظام"
+  },
+  "placeholder_input_customstyle": {
+    "message": "أدخل CSS المخصص (للمستخدمين المتقدمين)"
+  },
+  "placeholder_input_search": {
+    "message": "البحث في $engine$",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "placeholder_input_search_bookmarks": {
+    "message": "الإشارات المرجعية"
+  },
+  "search_browser_default": {
+    "message": "الافتراضي في المتصفح"
+  },
+  "placeholder_input_title": {
+    "message": "أدخل عنوان الإشارة المرجعية"
+  },
+  "label_title": {
+    "message": "العنوان"
+  },
+  "label_url": {
+    "message": "URL"
+  },
+  "label_folder": {
+    "message": "المجلد"
+  },
+  "url_field_tip": {
+    "message": "أدخل عنوان URL أو اتركه فارغًا إذا أردت إنشاء مجلد"
+  },
+  "btn_close": {
+    "message": "إلغاء"
+  },
+  "btn_save": {
+    "message": "حفظ"
+  },
+  "btn_back": {
+    "message": "تم"
+  },
+  "btn_apply": {
+    "message": "تطبيق"
+  },
+  "contextmenu_tab": {
+    "message": "فتح في علامة تبويب جديدة"
+  },
+  "contextmenu_window": {
+    "message": "فتح في نافذة جديدة"
+  },
+  "contextmenu_open_all": {
+    "message": "فتح الكل"
+  },
+  "contextmenu_open_all_window": {
+    "message": "فتح الكل في نافذة جديدة"
+  },
+  "contextmenu_incognito": {
+    "message": "فتح في وضع التصفح المتخفي"
+  },
+  "contextmenu_copy_link": {
+    "message": "نسخ عنوان الرابط"
+  },
+  "contextmenu_edit": {
+    "message": "تعديل"
+  },
+  "contextmenu_capture": {
+    "message": "تحديث الصورة المصغرة"
+  },
+  "contextmenu_upload": {
+    "message": "رفع من الحاسوب"
+  },
+  "contextmenu_upload_paste": {
+    "message": "رفع من الحافظة"
+  },
+  "contextmenu_remove": {
+    "message": "إزالة"
+  },
+  "confirm_delete_image": {
+    "message": "هل تريد حذف الصورة؟"
+  },
+  "confirm_delete_images": {
+    "message": "هل أنت متأكد؟ سيتم حذف جميع الصور المحلية"
+  },
+  "confirm_delete_bookmark": {
+    "message": "هل أنت متأكد من أنك تريد حذف الإشارة المرجعية؟"
+  },
+  "confirm_delete_folder": {
+    "message": "هل أنت متأكد من أنك تريد حذف المجلد وكل محتوياته؟"
+  },
+  "confirm_restore_default_settings": {
+    "message": "هل أنت متأكد من أنك تريد استعادة الإعدادات الافتراضية؟"
+  },
+  "confirm_clear_sync_settings": {
+    "message": "هل أنت متأكد من أنك تريد حذف جميع البيانات التي سبقت مزامنتها للبدء من جديد؟"
+  },
+  "confirm_sync_remote_settings": {
+    "message": "لديك بيانات سبقت مزامنتها!!\nهل تريد استبدال إعداداتك المحلية الحالية بإعداداتك البعيدة المحفوظة سابقًا؟"
+  },
+  "notice_image_removed": {
+    "message": "تمت إزالة الصورة"
+  },
+  "notice_thumb_image_updated": {
+    "message": "تم تحديث الصورة المصغرة للإشارة المرجعية"
+  },
+  "notice_bookmark_exist": {
+    "message": "الإشارة المرجعية موجودة بالفعل"
+  },
+  "notice_bookmark_created": {
+    "message": "تم إنشاء الإشارة المرجعية"
+  },
+  "notice_bookmark_updated": {
+    "message": "تم تحديث الإشارة المرجعية"
+  },
+  "notice_bookmark_removed": {
+    "message": "تم حذف الإشارة المرجعية \"<span data-title>$title$</span>\"",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "notice_folder_removed": {
+    "message": "تم حذف المجلد \"<span data-title>$title$</span>\"",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "notice_selected_bookmarks_removed": {
+    "message": "تم حذف الإشارات المرجعية المحددة"
+  },
+  "notice_images_removed": {
+    "message": "تم حذف جميع الصور"
+  },
+  "notice_cant_find_id": {
+    "message": "تعذر العثور على المجلد بالمعرّف. ربما لم تتم مزامنة الإشارات المرجعية"
+  },
+  "notice_reset_default_settings": {
+    "message": "تمت إعادة تعيين الإعدادات المحلية الافتراضية"
+  },
+  "notice_sync_settings_cleared": {
+    "message": "تم مسح مزامنة البيانات"
+  },
+  "notice_bg_image_updated": {
+    "message": "تم تغيير صورة الخلفية"
+  },
+  "notice_thumbnails_update_complete": {
+    "message": "اكتمل تحديث الصور المصغرة"
+  },
+  "notice_link_copied": {
+    "message": "تم نسخ الرابط"
+  },
+  "alert_file_type_fail_type": {
+    "message": "نوع الملف غير صالح\nنوع الملف الصالح ($type$)",
+    "placeholders": {
+      "type": {
+        "content": "$1"
+      }
+    }
+  },
+  "alert_file_type_fail_size": {
+    "message": "الحد الأقصى لحجم الملف المرفوع: $filesize$ ميغابايت",
+    "placeholders": {
+      "filesize": {
+        "content": "$1"
+      }
+    }
+  },
+  "not_found_text": {
+    "message": "تعذر العثور على المجلد بالمعرّف. ربما لم تتم مزامنة الإشارات المرجعية، أو حذفت هذا المجلد أو نقلته."
+  },
+  "not_found_link_text": {
+    "message": "شريط الإشارات المرجعية"
+  },
+  "add_bookmark": {
+    "message": "إضافة إلى الإشارات المرجعية"
+  },
+  "save_to_current_folder": {
+    "message": "الحفظ في المجلد الحالي"
+  },
+  "edit_bookmark": {
+    "message": "تعديل الإشارة المرجعية"
+  },
+  "options": {
+    "message": "الخيارات"
+  },
+  "view_setting": {
+    "message": "العرض"
+  },
+  "general_setting": {
+    "message": "عام"
+  },
+  "advanced_setting": {
+    "message": "متقدم"
+  },
+  "dial_width": {
+    "message": "عرض اللوحة"
+  },
+  "number_of_columns": {
+    "message": "عدد الأعمدة"
+  },
+  "vertical_center": {
+    "message": "التوسيط العمودي"
+  },
+  "default_folder_id": {
+    "message": "المجلد الافتراضي للعرض"
+  },
+  "background": {
+    "message": "الخلفية"
+  },
+  "color": {
+    "message": "اللون"
+  },
+  "background_noimage": {
+    "message": "بدون صورة خلفية"
+  },
+  "background_noimage_text": {
+    "message": "سمة بدون صورة خلفية"
+  },
+  "background_bing": {
+    "message": "صورة اليوم من Bing"
+  },
+  "background_bing_text": {
+    "message": "صورة اليوم من Bing هي صورة خلفية يومية تعرض في الصفحة الرئيسية لـ Bing. تعرض Microsoft كل يوم صورة مذهلة أو لافتة للطبيعة أو العمارة أو الثقافة من حول العالم"
+  },
+  "bing_permission_toast": {
+    "message": "تتطلب صورة اليوم من Bing إذن المضيف لـ bing.com. يمكنك تفعيل هذا الإذن في <a href=\"/options.html\">صفحة الإعدادات</a> باختيار خيار \"صورة اليوم من Bing\" وتأكيد الإذن"
+  },
+  "background_external": {
+    "message": "صورة من عنوان URL"
+  },
+  "background_local": {
+    "message": "صورة أو فيديو من الحاسوب"
+  },
+  "background_effect": {
+    "message": "تأثير الخلفية"
+  },
+  "background_effect_note": {
+    "message": "ميزة تجريبية، وقد تؤثر في الأداء"
+  },
+  "background_effect_distortion": {
+    "message": "تشويه"
+  },
+  "background_effect_none": {
+    "message": "بلا"
+  },
+  "choose_file": {
+    "message": "صورة أو فيديو"
+  },
+  "show_settings_icon": {
+    "message": "إظهار أيقونة الإعدادات"
+  },
+  "show_toolbar": {
+    "message": "إظهار شريط البحث واختيار المجلد"
+  },
+  "show_create_column": {
+    "message": "إظهار عمود إضافة إشارة مرجعية"
+  },
+  "show_bookmark_title": {
+    "message": "إظهار عنوان الإشارة المرجعية"
+  },
+  "show_favicon": {
+    "message": "إظهار أيقونة الموقع بجانب العنوان"
+  },
+  "open_link_newtab": {
+    "message": "فتح الإشارات المرجعية ونتائج البحث في علامة تبويب جديدة"
+  },
+  "show_contextmenu_item": {
+    "message": "الإظهار في قائمة السياق"
+  },
+  "drag_and_drop": {
+    "message": "تفعيل السحب والإفلات"
+  },
+  "auto_generate_thumbnail": {
+    "message": "إنشاء صورة مصغرة عند إنشاء إشارة مرجعية"
+  },
+  "enable_sync": {
+    "message": "تفعيل المزامنة"
+  },
+  "advanced_settings": {
+    "message": "الإعدادات المتقدمة"
+  },
+  "clear_background_locals": {
+    "message": "مسح مجلد الصور المحلية"
+  },
+  "reset_local_default": {
+    "message": "إعادة تعيين الإعدادات المحلية إلى القيم الافتراضية"
+  },
+  "reset_sync_text": {
+    "message": "حذف البيانات المتزامنة من الخادم"
+  },
+  "option_not_sync": {
+    "message": "هذا الخيار غير متزامن"
+  },
+  "custom_style": {
+    "message": "CSS مخصص"
+  },
+  "version": {
+    "message": "الإصدار"
+  },
+  "thumbnails_creation": {
+    "message": "جارٍ إنشاء الصور المصغرة: $start$ من $total$",
+    "placeholders": {
+      "start": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "thumbnails_update_warn": {
+    "message": "قد يؤثر تحديث الصور المصغرة في الأداء (بحسب عدد الإشارات المرجعية في المجلد وأداء الحاسوب)"
+  },
+  "thumbnails_update_button": {
+    "message": "زر تحديث الصور المصغرة"
+  },
+  "thumbnails_update_recursive": {
+    "message": "بما في ذلك المجلدات الفرعية"
+  },
+  "thumbnails_update_recursive_note": {
+    "message": "إذا كان الخيار \"$option$\" مفعّلًا",
+    "placeholders": {
+      "option": {
+        "content": "$1"
+      }
+    }
+  },
+  "folder_preview": {
+    "message": "عرض الصور المصغرة للمواقع على المجلد بدلًا من الأيقونة"
+  },
+  "folder_preview_description": {
+    "message": "عند تفعيل هذا الإعداد، ستُعرض الصور المصغرة لأربعة مواقع عشوائية من المجلد بدلًا من الأيقونة أو الصورة المخصصة."
+  },
+  "backup_settings": {
+    "message": "استيراد / تصدير الإعدادات"
+  },
+  "backup_settings_description": {
+    "message": "نسخ احتياطي لإعدادات الإضافة فقط، دون الإشارات المرجعية والصور"
+  },
+  "import": {
+    "message": "استيراد"
+  },
+  "export": {
+    "message": "تصدير"
+  },
+  "import_settings_success": {
+    "message": "تم استيراد الإعدادات"
+  },
+  "import_settings_failed": {
+    "message": "تعذر تحليل ملف الإعدادات"
+  },
+  "without_confirmation": {
+    "message": "عدم طلب التأكيد عند الحذف"
+  },
+  "services_enable": {
+    "message": "لوحة الوصول السريع إلى الخدمات"
+  },
+  "services_enable_description": {
+    "message": "قائمة روابط سريعة لتطبيقات الويب والخدمات الأكثر استخدامًا"
+  },
+  "toggle_clipboard_access": {
+    "message": "إذن القراءة من الحافظة"
+  },
+  "toggle_clipboard_access_description": {
+    "message": "يسمح للإضافة بقراءة البيانات من الحافظة (لرفع الصورة المصغرة للإشارة المرجعية من الحافظة). سيتوفر الخيار \"لصق من الحافظة\" في قائمة السياق للإشارة المرجعية. إذا كان هذا الإذن يقلقك، فلا تفعّله."
+  },
+  "service_settings_btn": {
+    "message": "ضبط"
+  },
+  "services_add_title": {
+    "message": "إضافة"
+  },
+  "services_limit": {
+    "message": "الحد الأقصى لعدد الخدمات: $total$",
+    "placeholders": {
+      "total": {
+        "content": "$1"
+      }
+    }
+  },
+  "service_name": {
+    "message": "الاسم"
+  },
+  "service_link": {
+    "message": "الرابط"
+  },
+  "error_input_required": {
+    "message": "حقل مطلوب"
+  },
+  "error_input_url": {
+    "message": "عنوان URL غير صالح"
+  },
+  "thumbnails_update_delay": {
+    "message": "المهلة قبل إنشاء الصورة المصغرة"
+  },
+  "thumbnails_update_delay_note": {
+    "message": "قد يفيد ذلك عندما يستغرق تحميل محتوى الصفحة وقتًا طويلًا. كلما طالت المهلة، طال الانتظار"
+  },
+  "close_tab_after_adding_bookmark": {
+    "message": "إغلاق علامة التبويب تلقائيًا بعد إضافتها إلى الإشارات المرجعية"
+  },
+  "close_tab_after_adding_bookmark_note": {
+    "message": "عند الإضافة عبر قائمة السياق فقط"
+  },
+  "empty_search": {
+    "message": "لم يتم العثور على إشارات مرجعية"
+  },
+  "logo_external": {
+    "message": "شعارات خارجية"
+  },
+  "logo_external_note": {
+    "message": "رابط إلى مورد شعارات من طرف ثالث. يرجى الانتباه، يجب أن تبقى السلسلة <code>{{website}}</code> دون تغيير وأن تُدرج في المكان المناسب من الرابط."
+  },
+  "delete_thumbnail": {
+    "message": "حذف الصورة المصغرة"
+  },
+  "show_back_column": {
+    "message": "إظهار عمود الرجوع في الإشارات المرجعية"
+  },
+  "search_engine": {
+    "message": "محرك البحث الافتراضي"
+  },
+  "move_to_start": {
+    "message": "نقل الإشارة المرجعية إلى أعلى القائمة داخل المجلد"
+  },
+  "bookmarks_sorting_type": {
+    "message": "الفرز حسب النوع"
+  },
+  "sort_by": {
+    "message": "الفرز حسب"
+  },
+  "sort_by_date": {
+    "message": "التاريخ"
+  },
+  "sort_by_alphabet": {
+    "message": "الترتيب الأبجدي"
+  },
+  "not_sorting": {
+    "message": "بدون فرز"
+  },
+  "folders_on_top": {
+    "message": "المجلدات في الأعلى"
+  },
+  "folders_at_the_bottom": {
+    "message": "المجلدات في الأسفل"
+  },
+  "bookmarks_sorting_warning": {
+    "message": "سيتم تعطيل الفرز بالسحب والإفلات إذا اختير أحد خيارات الفرز"
+  },
+  "extension_updated_notification": {
+    "message": "تم تحديث الإضافة"
+  },
+  "whats_new": {
+    "message": "الجديد"
+  },
+  "search_autofocus": {
+    "message": "التركيز على شريط البحث"
+  },
+  "confirm_delete_selected_bookmarks": {
+    "message": "هل أنت متأكد من أنك تريد حذف الإشارات المرجعية المحددة؟"
+  },
+  "button_action_move": {
+    "message": "نقل إلى مجلد"
+  },
+  "enable_virtual_pagination": {
+    "message": "ترقيم الصفحات الافتراضي"
+  },
+  "enable_virtual_pagination_note": {
+    "message": "يقسّم ارتفاع المستند إلى أقسام للتنقل بينها (تجريبي)"
+  },
+  "parent_folder": {
+    "message": "المجلد الأصل"
+  },
+  "new_bookmark": {
+    "message": "إشارة مرجعية جديدة"
+  },
+  "modal_dismiss": {
+    "message": "إغلاق النافذة المنبثقة"
+  },
+  "remove_thumbnail": {
+    "message": "إزالة الصورة المصغرة"
+  },
+  "thumbnails_update": {
+    "message": "تحديث الصور المصغرة"
+  },
+  "bookmark_context": {
+    "message": "قائمة سياق الإشارة المرجعية"
+  },
+  "clear_search": {
+    "message": "مسح البحث"
+  },
+  "search_suggestions_permission_tooltip": {
+    "message": "يلزم الوصول إلى Google.com للحصول على اقتراحات الإكمال التلقائي للبحث"
+  },
+  "search": {
+    "message": "بحث"
+  },
+  "hide_services_form": {
+    "message": "إخفاء نموذج الخدمات"
+  },
+  "toggle_selected_bookmarks_popup": {
+    "message": "تبديل النافذة المنبثقة لفتح الروابط"
+  },
+  "toggle_services_popup": {
+    "message": "تبديل النافذة المنبثقة للخدمات"
+  },
+  "toggle_search_popup": {
+    "message": "تبديل النافذة المنبثقة للبحث"
+  },
+  "open_selected": {
+    "message": "فتح المحدد"
+  },
+  "delete_selected": {
+    "message": "حذف المحدد"
+  },
+  "select_folder": {
+    "message": "اختيار مجلد"
+  },
+  "show_last_opened_folder": {
+    "message": "إظهار آخر مجلد تم فتحه"
+  },
+  "remove_service": {
+    "message": "إزالة $service$",
+    "placeholders": {
+      "service": {
+        "content": "$1"
+      }
+    }
+  },
+  "history_back": {
+    "message": "الرجوع في السجل"
+  },
+  "incognito_access_note": {
+    "message": "يجب السماح للإضافة بالعمل في الوضع الخاص"
+  },
+  "notice_host_permissions": {
+    "message": "لإنشاء صور مصغرة للمواقع، يلزم إذن من المستخدم ليتمكن الامتداد من الوصول إلى المواقع"
+  },
+  "learn_more": {
+    "message": "اعرف المزيد"
+  },
+  "why_use_host_permissions": {
+    "message": "لماذا يُستخدم هذا الإذن؟"
+  },
+  "host_permissions_info": {
+    "message": "<p>هذا الإذن ضروري لإنشاء لقطات شاشة للمواقع. لا تجمع الإضافة بياناتك على المواقع ولا تتتبعها ولا تعدلها. التعديل الوحيد الذي يحدث بعد فتح نافذة منفصلة للموقع هو إخفاء شريط التمرير في الموقع قبل التقاط اللقطة (لتكون اللقطة خالية من شريط التمرير قدر الإمكان). رمز الإضافة متاح على <a href=\"https://github.com/k-ivan/visual-bookmarks-chrome\" target=\"_blank\">Github</a>. إذا كان هذا الإذن يقلقك، يمكنك اختيار عدم منحه؛ ستعمل الإضافة بدونه، لكن إنشاء لقطات شاشة للمواقع لإشاراتك المرجعية لن يكون متاحًا.</p><p>سيُطلب هذا الإذن عند محاولة التقاط لقطة شاشة لموقع (إذا كان معطّلًا). يمكنك أيضًا إدارة هذا الحق من إعدادات المتصفح بفتح النافذة التي تعرض معلومات تفصيلية عن الإضافة.</p><p>عادةً، يكون هذا الإذن مفعّلًا افتراضيًا في متصفحات مثل Chrome وEdge، بينما يكون معطّلًا في Firefox. لذلك قد يختلف السلوك الافتراضي بحسب المتصفح.</p>"
+  },
+  "example_string": {
+    "message": "مثال: $string$",
+    "placeholders": {
+      "string": {
+        "content": "$1"
+      }
+    }
+  },
+  "undo": {
+    "message": "تراجع"
+  }
+}
