@@ -1,0 +1,583 @@
+{
+  "ext_name": {
+    "message": "Visual bookmarks"
+  },
+  "ext_desc": {
+    "message": "Página sencilla de marcadores de acceso rápido con búsqueda, y opciones para añadir, editar, eliminar y arrastrar marcadores."
+  },
+  "default_title": {
+    "message": "Visual bookmarks"
+  },
+  "color_theme": {
+    "message": "Tema de color"
+  },
+  "dark_theme": {
+    "message": "Oscuro"
+  },
+  "light_theme": {
+    "message": "Claro"
+  },
+  "os_theme": {
+    "message": "Tema del sistema"
+  },
+  "placeholder_input_customstyle": {
+    "message": "Introduce tu CSS personalizado (para usuarios avanzados)"
+  },
+  "placeholder_input_search": {
+    "message": "Buscar en $engine$",
+    "placeholders": {
+      "engine": {
+        "content": "$1"
+      }
+    }
+  },
+  "placeholder_input_search_bookmarks": {
+    "message": "marcadores"
+  },
+  "search_browser_default": {
+    "message": "Predeterminado del navegador"
+  },
+  "placeholder_input_title": {
+    "message": "Introduce el título del marcador"
+  },
+  "label_title": {
+    "message": "Título"
+  },
+  "label_url": {
+    "message": "URL"
+  },
+  "label_folder": {
+    "message": "Carpeta"
+  },
+  "url_field_tip": {
+    "message": "Introduce la URL o déjala en blanco si quieres crear una carpeta"
+  },
+  "btn_close": {
+    "message": "Cancelar"
+  },
+  "btn_save": {
+    "message": "Guardar"
+  },
+  "btn_back": {
+    "message": "Hecho"
+  },
+  "btn_apply": {
+    "message": "Aplicar"
+  },
+  "contextmenu_tab": {
+    "message": "Abrir en una pestaña nueva"
+  },
+  "contextmenu_window": {
+    "message": "Abrir en una ventana nueva"
+  },
+  "contextmenu_open_all": {
+    "message": "Abrir todos"
+  },
+  "contextmenu_open_all_window": {
+    "message": "Abrir todos en una ventana nueva"
+  },
+  "contextmenu_incognito": {
+    "message": "Abrir en modo incógnito"
+  },
+  "contextmenu_copy_link": {
+    "message": "Copiar dirección del enlace"
+  },
+  "contextmenu_edit": {
+    "message": "Editar"
+  },
+  "contextmenu_capture": {
+    "message": "Actualizar miniatura"
+  },
+  "contextmenu_upload": {
+    "message": "Subir desde el ordenador"
+  },
+  "contextmenu_upload_paste": {
+    "message": "Subir desde el portapapeles"
+  },
+  "contextmenu_remove": {
+    "message": "Eliminar"
+  },
+  "confirm_delete_image": {
+    "message": "¿Eliminar la imagen?"
+  },
+  "confirm_delete_images": {
+    "message": "¿Seguro? Se eliminarán todas las imágenes locales"
+  },
+  "confirm_delete_bookmark": {
+    "message": "¿Seguro que quieres eliminar el marcador?"
+  },
+  "confirm_delete_folder": {
+    "message": "¿Seguro que quieres eliminar la carpeta y todo su contenido?"
+  },
+  "confirm_restore_default_settings": {
+    "message": "¿Seguro que quieres restaurar la configuración predeterminada?"
+  },
+  "confirm_clear_sync_settings": {
+    "message": "¿Seguro que quieres eliminar todos los datos sincronizados anteriormente para empezar de cero?"
+  },
+  "confirm_sync_remote_settings": {
+    "message": "¡¡Ya habías sincronizado datos antes!!\n¿Quieres sobrescribir tu configuración local actual con la configuración remota guardada anteriormente?"
+  },
+  "notice_image_removed": {
+    "message": "La imagen se ha eliminado"
+  },
+  "notice_thumb_image_updated": {
+    "message": "La miniatura del marcador se ha actualizado"
+  },
+  "notice_bookmark_exist": {
+    "message": "El marcador ya existe"
+  },
+  "notice_bookmark_created": {
+    "message": "Marcador creado"
+  },
+  "notice_bookmark_updated": {
+    "message": "Marcador actualizado"
+  },
+  "notice_bookmark_removed": {
+    "message": "Marcador \"<span data-title>$title$</span>\" eliminado",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "notice_folder_removed": {
+    "message": "Carpeta \"<span data-title>$title$</span>\" eliminada",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "notice_selected_bookmarks_removed": {
+    "message": "Los marcadores seleccionados se han eliminado"
+  },
+  "notice_images_removed": {
+    "message": "Se han eliminado todas las imágenes"
+  },
+  "notice_cant_find_id": {
+    "message": "No se encuentra la carpeta por su id. Quizá no hayas sincronizado los marcadores"
+  },
+  "notice_reset_default_settings": {
+    "message": "Se ha restablecido la configuración local predeterminada"
+  },
+  "notice_sync_settings_cleared": {
+    "message": "Sincronización de datos borrada"
+  },
+  "notice_bg_image_updated": {
+    "message": "La imagen de fondo se ha cambiado"
+  },
+  "notice_thumbnails_update_complete": {
+    "message": "Actualización de miniaturas completada"
+  },
+  "notice_link_copied": {
+    "message": "Enlace copiado"
+  },
+  "alert_file_type_fail_type": {
+    "message": "Tipo de archivo incorrecto\nTipo de archivo válido ($type$)",
+    "placeholders": {
+      "type": {
+        "content": "$1"
+      }
+    }
+  },
+  "alert_file_type_fail_size": {
+    "message": "Tamaño máximo de archivo: $filesize$ MB",
+    "placeholders": {
+      "filesize": {
+        "content": "$1"
+      }
+    }
+  },
+  "not_found_text": {
+    "message": "No se encuentra la carpeta por su id. Puede que no hayas sincronizado los marcadores, o que hayas eliminado o movido esta carpeta."
+  },
+  "not_found_link_text": {
+    "message": "Barra de marcadores"
+  },
+  "add_bookmark": {
+    "message": "Añadir a marcadores"
+  },
+  "save_to_current_folder": {
+    "message": "Guardar en la carpeta actual"
+  },
+  "edit_bookmark": {
+    "message": "Editar marcador"
+  },
+  "options": {
+    "message": "Opciones"
+  },
+  "view_setting": {
+    "message": "Vista"
+  },
+  "general_setting": {
+    "message": "General"
+  },
+  "advanced_setting": {
+    "message": "Avanzado"
+  },
+  "dial_width": {
+    "message": "Ancho del panel"
+  },
+  "number_of_columns": {
+    "message": "Número de columnas"
+  },
+  "vertical_center": {
+    "message": "Centrado vertical"
+  },
+  "default_folder_id": {
+    "message": "Carpeta predeterminada que mostrar"
+  },
+  "background": {
+    "message": "Fondo"
+  },
+  "color": {
+    "message": "Color"
+  },
+  "background_noimage": {
+    "message": "Sin imagen de fondo"
+  },
+  "background_noimage_text": {
+    "message": "Tema sin imagen de fondo"
+  },
+  "background_bing": {
+    "message": "Imagen del día de Bing"
+  },
+  "background_bing_text": {
+    "message": "La imagen del día de Bing es una foto de fondo diaria que aparece en la página de inicio de Bing. Cada día, Microsoft presenta una imagen espectacular o interesante de la naturaleza, la arquitectura o la cultura de todo el mundo"
+  },
+  "bing_permission_toast": {
+    "message": "La imagen del día de Bing requiere permiso de host para bing.com. Puedes activar este permiso en la <a href=\"/options.html\">página de configuración</a> seleccionando la opción \"Imagen del día de Bing\" y confirmando el permiso"
+  },
+  "background_external": {
+    "message": "Imagen desde una URL"
+  },
+  "background_local": {
+    "message": "Imagen o vídeo del ordenador"
+  },
+  "background_effect": {
+    "message": "Efecto de fondo"
+  },
+  "background_effect_note": {
+    "message": "Función experimental, puede afectar al rendimiento"
+  },
+  "background_effect_distortion": {
+    "message": "Distorsión"
+  },
+  "background_effect_none": {
+    "message": "Ninguno"
+  },
+  "choose_file": {
+    "message": "Imagen o vídeo"
+  },
+  "show_settings_icon": {
+    "message": "Mostrar el icono de configuración"
+  },
+  "show_toolbar": {
+    "message": "Mostrar la barra de búsqueda y la selección de carpeta"
+  },
+  "show_create_column": {
+    "message": "Mostrar la columna para añadir un marcador"
+  },
+  "show_bookmark_title": {
+    "message": "Mostrar el título del marcador"
+  },
+  "show_favicon": {
+    "message": "Mostrar el favicon junto al título"
+  },
+  "open_link_newtab": {
+    "message": "Abrir marcadores y búsquedas en una pestaña nueva"
+  },
+  "show_contextmenu_item": {
+    "message": "Mostrar en el menú contextual"
+  },
+  "drag_and_drop": {
+    "message": "Activar arrastrar y soltar"
+  },
+  "auto_generate_thumbnail": {
+    "message": "Generar una miniatura al crear un marcador"
+  },
+  "enable_sync": {
+    "message": "Activar la sincronización"
+  },
+  "advanced_settings": {
+    "message": "Configuración avanzada"
+  },
+  "clear_background_locals": {
+    "message": "Vaciar la carpeta de imágenes locales"
+  },
+  "reset_local_default": {
+    "message": "Restablecer la configuración local a los valores predeterminados"
+  },
+  "reset_sync_text": {
+    "message": "Eliminar los datos sincronizados del servidor"
+  },
+  "option_not_sync": {
+    "message": "La opción no se sincroniza"
+  },
+  "custom_style": {
+    "message": "CSS personalizado"
+  },
+  "version": {
+    "message": "Versión"
+  },
+  "thumbnails_creation": {
+    "message": "Creando miniaturas: $start$ de $total$",
+    "placeholders": {
+      "start": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "thumbnails_update_warn": {
+    "message": "Actualizar las miniaturas puede afectar al rendimiento (según el número de marcadores de una carpeta y el rendimiento del ordenador)"
+  },
+  "thumbnails_update_button": {
+    "message": "Botón de actualización de miniaturas"
+  },
+  "thumbnails_update_recursive": {
+    "message": "Incluir subcarpetas"
+  },
+  "thumbnails_update_recursive_note": {
+    "message": "Si la opción \"$option$\" está activada",
+    "placeholders": {
+      "option": {
+        "content": "$1"
+      }
+    }
+  },
+  "folder_preview": {
+    "message": "Miniaturas de sitios en la carpeta en lugar de un icono"
+  },
+  "folder_preview_description": {
+    "message": "Mientras esta opción esté activada, se mostrarán miniaturas de 4 sitios aleatorios de la carpeta en lugar del icono o la imagen personalizada."
+  },
+  "backup_settings": {
+    "message": "Importar / exportar configuración"
+  },
+  "backup_settings_description": {
+    "message": "Copia de seguridad solo de la configuración de la extensión, sin marcadores ni imágenes"
+  },
+  "import": {
+    "message": "Importar"
+  },
+  "export": {
+    "message": "Exportar"
+  },
+  "import_settings_success": {
+    "message": "Configuración importada"
+  },
+  "import_settings_failed": {
+    "message": "No se pudo analizar el archivo de configuración"
+  },
+  "without_confirmation": {
+    "message": "No pedir confirmación al eliminar"
+  },
+  "services_enable": {
+    "message": "Panel de acceso rápido a servicios"
+  },
+  "services_enable_description": {
+    "message": "Menú de enlaces rápidos a aplicaciones web y servicios de uso frecuente"
+  },
+  "toggle_clipboard_access": {
+    "message": "Permiso para leer del portapapeles"
+  },
+  "toggle_clipboard_access_description": {
+    "message": "Permite que la extensión lea datos del portapapeles (para subir la miniatura del marcador desde el portapapeles). En el menú contextual del marcador estará disponible la opción \"Pegar desde el portapapeles\". Si este permiso te preocupa, simplemente no lo actives."
+  },
+  "service_settings_btn": {
+    "message": "Ajustar"
+  },
+  "services_add_title": {
+    "message": "Añadir"
+  },
+  "services_limit": {
+    "message": "Número máximo de servicios: $total$",
+    "placeholders": {
+      "total": {
+        "content": "$1"
+      }
+    }
+  },
+  "service_name": {
+    "message": "Nombre"
+  },
+  "service_link": {
+    "message": "Enlace"
+  },
+  "error_input_required": {
+    "message": "Campo obligatorio"
+  },
+  "error_input_url": {
+    "message": "La URL no es válida"
+  },
+  "thumbnails_update_delay": {
+    "message": "Retraso antes de crear una miniatura"
+  },
+  "thumbnails_update_delay_note": {
+    "message": "Puede ser útil cuando el contenido de la página tarda mucho en cargarse. Cuanto mayor sea el retraso, más larga será la espera"
+  },
+  "close_tab_after_adding_bookmark": {
+    "message": "Cerrar automáticamente una pestaña si la has añadido a marcadores"
+  },
+  "close_tab_after_adding_bookmark_note": {
+    "message": "Solo al añadir mediante el menú contextual"
+  },
+  "empty_search": {
+    "message": "No se han encontrado marcadores"
+  },
+  "logo_external": {
+    "message": "Logotipos externos"
+  },
+  "logo_external_note": {
+    "message": "Enlace a un recurso de logotipos de terceros. Ten cuidado: la subcadena <code>{{website}}</code> debe permanecer sin cambios e insertarse en el lugar adecuado del enlace."
+  },
+  "delete_thumbnail": {
+    "message": "Eliminar miniatura"
+  },
+  "show_back_column": {
+    "message": "Mostrar la columna de volver en los marcadores"
+  },
+  "search_engine": {
+    "message": "Motor de búsqueda predeterminado"
+  },
+  "move_to_start": {
+    "message": "Mover un marcador al principio de la lista dentro de una carpeta"
+  },
+  "bookmarks_sorting_type": {
+    "message": "Ordenar por tipo"
+  },
+  "sort_by": {
+    "message": "Ordenar por"
+  },
+  "sort_by_date": {
+    "message": "Fecha"
+  },
+  "sort_by_alphabet": {
+    "message": "Alfabéticamente"
+  },
+  "not_sorting": {
+    "message": "Sin ordenar"
+  },
+  "folders_on_top": {
+    "message": "Carpetas arriba"
+  },
+  "folders_at_the_bottom": {
+    "message": "Carpetas abajo"
+  },
+  "bookmarks_sorting_warning": {
+    "message": "Si se selecciona una de las opciones de ordenación, se desactivará la ordenación por arrastrar y soltar"
+  },
+  "extension_updated_notification": {
+    "message": "La extensión se ha actualizado"
+  },
+  "whats_new": {
+    "message": "Novedades"
+  },
+  "search_autofocus": {
+    "message": "Enfocar la barra de búsqueda"
+  },
+  "confirm_delete_selected_bookmarks": {
+    "message": "¿Seguro que quieres eliminar los marcadores seleccionados?"
+  },
+  "button_action_move": {
+    "message": "Mover a la carpeta"
+  },
+  "enable_virtual_pagination": {
+    "message": "Paginación virtual"
+  },
+  "enable_virtual_pagination_note": {
+    "message": "Divide la altura del documento en secciones para navegar por ellas (experimento)"
+  },
+  "parent_folder": {
+    "message": "Carpeta superior"
+  },
+  "new_bookmark": {
+    "message": "Nuevo marcador"
+  },
+  "modal_dismiss": {
+    "message": "Cerrar el cuadro de diálogo"
+  },
+  "remove_thumbnail": {
+    "message": "Quitar miniatura"
+  },
+  "thumbnails_update": {
+    "message": "Actualización de miniaturas"
+  },
+  "bookmark_context": {
+    "message": "Contexto del marcador"
+  },
+  "clear_search": {
+    "message": "Borrar la búsqueda"
+  },
+  "search_suggestions_permission_tooltip": {
+    "message": "Se necesita acceso a Google.com para las sugerencias de autocompletado de la búsqueda"
+  },
+  "search": {
+    "message": "Buscar"
+  },
+  "hide_services_form": {
+    "message": "Ocultar el formulario de servicios"
+  },
+  "toggle_selected_bookmarks_popup": {
+    "message": "Mostrar u ocultar la ventana emergente para abrir enlaces"
+  },
+  "toggle_services_popup": {
+    "message": "Mostrar u ocultar la ventana emergente de servicios"
+  },
+  "toggle_search_popup": {
+    "message": "Mostrar u ocultar la ventana emergente de búsqueda"
+  },
+  "open_selected": {
+    "message": "Abrir seleccionados"
+  },
+  "delete_selected": {
+    "message": "Eliminar seleccionados"
+  },
+  "select_folder": {
+    "message": "Selecciona una carpeta"
+  },
+  "show_last_opened_folder": {
+    "message": "Mostrar la última carpeta abierta"
+  },
+  "remove_service": {
+    "message": "Quitar $service$",
+    "placeholders": {
+      "service": {
+        "content": "$1"
+      }
+    }
+  },
+  "history_back": {
+    "message": "Atrás en el historial"
+  },
+  "incognito_access_note": {
+    "message": "Debes permitir que la extensión se ejecute en modo privado"
+  },
+  "notice_host_permissions": {
+    "message": "Para crear miniaturas de sitios web, se necesita el permiso del usuario para que la extensión acceda a los sitios web"
+  },
+  "learn_more": {
+    "message": "Más información"
+  },
+  "why_use_host_permissions": {
+    "message": "¿Por qué se usa este permiso?"
+  },
+  "host_permissions_info": {
+    "message": "<p>Este permiso es necesario para generar capturas de pantalla de sitios web. La extensión no recopila, rastrea ni modifica tus datos en los sitios web. La única modificación que se produce tras abrir una ventana aparte con el sitio web es ocultar la barra de desplazamiento del sitio antes de generar la captura (para que la captura quede lo más libre posible de barras de desplazamiento). El código de la extensión está disponible en <a href=\"https://github.com/k-ivan/visual-bookmarks-chrome\" target=\"_blank\">Github</a>. Si este permiso te preocupa, puedes decidir no concederlo: la extensión seguirá funcionando sin él, pero no estará disponible la generación de capturas de pantalla de sitios web para los marcadores.</p><p>Este permiso se solicitará al intentar hacer una captura de un sitio web (si está desactivado). También puedes gestionarlo en la configuración del navegador abriendo la ventana con información detallada sobre la extensión.</p><p>Normalmente, en navegadores como Chrome y Edge este permiso está activado de forma predeterminada, mientras que en Firefox está desactivado. Por lo tanto, el comportamiento predeterminado puede variar según el navegador.</p>"
+  },
+  "example_string": {
+    "message": "Ejemplo: $string$",
+    "placeholders": {
+      "string": {
+        "content": "$1"
+      }
+    }
+  },
+  "undo": {
+    "message": "Deshacer"
+  }
+}
