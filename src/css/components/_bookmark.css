@@ -8,7 +8,6 @@
   background-color: var(--bookmark-bg);
   border-radius: var(--bookmark-radius);
   outline: 1px solid rgb(0 0 0 / 10%);
-  transition: scale 0.15s ease;
 
   &:focus-visible {
     box-shadow: 0 0 0 3px var(--bookmark-outline-color);
@@ -112,7 +111,6 @@
 }
 
 .bookmark-btn--back {
-  transition: scale 0.15s ease;
   &:has(.has-highlight) {
     scale: 0.95;
   }

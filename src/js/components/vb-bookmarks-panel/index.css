@@ -20,6 +20,7 @@
   box-shadow: 0 0 14px rgba(0 0 0 / 20%);
   backdrop-filter: blur(10px);
   outline: none;
+  will-change: transform;
 
   & button:focus-visible {
     outline: 2px solid var(--color-primary);

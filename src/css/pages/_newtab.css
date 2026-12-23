@@ -9,10 +9,13 @@
 body {
   overflow-y: hidden;
 }
+
 .app {
   overflow-y: scroll;
   height: 100vh;
+  will-change: scroll-position;
 }
+
 .aside-controls {
   position: fixed;
   top: 12px;
@@ -182,12 +185,6 @@ body {
 
 .has-image .empty-search {
   background-color: var(--theme-background-3-alpha-65);
-}
-
-/* transition for selected bookmark if dragging is not active  */
-.grid:not(.has-dragging) .bookmark {
-  transition: transform 0.15s ease;
-  transition-property: transform, box-shadow;
 }
 
 .has-search vb-virtual-pagination {
