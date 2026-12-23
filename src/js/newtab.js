@@ -47,10 +47,7 @@ const customScreen = document.getElementById('customScreen');
 const ctxMenuEl = document.getElementById('context-menu');
 const upload = document.getElementById('upload');
 const asideControlsNode = document.getElementById('aside_controls');
-const panelActions = {
-  tween: null,
-  tweenActive: false
-};
+
 let multipleSelectedBookmarks = [];
 let lastSelectedBookmark = null;
 let isGenerateThumbs = false;
