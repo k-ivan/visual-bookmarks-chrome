@@ -80,7 +80,8 @@ async function init() {
 
   // Modal
   modalInstance = new Gmodal(document.getElementById('modal'), {
-    closeBackdrop: false
+    closeBackdrop: false,
+    scrollbarGutter: true
   });
   modalInstance.element.addEventListener('gmodal:open', function() {
     storage.local.remove('extension_updated');

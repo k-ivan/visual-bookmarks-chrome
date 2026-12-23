@@ -109,8 +109,8 @@ async function init() {
   });
 
   modalApi = new Gmodal(modal, {
-    stickySelectors: ['.sticky'],
-    closeBackdrop: false
+    closeBackdrop: false,
+    scrollbarGutter: true
   });
   modalApi.element.addEventListener('gmodal:beforeopen', () => {
     // reset form and validation errors
@@ -125,8 +125,8 @@ async function init() {
     }
   });
   const modalPermissionsApi = new Gmodal('#modal-host-permissions', {
-    stickySelectors: ['.sticky'],
-    closeBackdrop: false
+    closeBackdrop: false,
+    scrollbarGutter: true
   });
 
   const formBookmarkEl = document.getElementById('formBookmark');

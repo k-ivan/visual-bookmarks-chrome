@@ -30,7 +30,9 @@ body.gmodal-open {
   right: 0;
   bottom: 0;
   z-index: 99999;
-  overflow-y: scroll;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-gutter: stable;
   -webkit-overflow-scrolling: touch;
   outline: 0;
 

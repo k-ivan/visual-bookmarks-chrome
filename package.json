@@ -50,7 +50,7 @@
     "webpackbar": "^5.0.2"
   },
   "dependencies": {
-    "glory-modal": "^2.3.2",
+    "glory-modal": "^2.4.1",
     "idb": "^7.1.1",
     "tabs-slider": "^3.1.1"
   }

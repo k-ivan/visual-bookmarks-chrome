@@ -37,12 +37,12 @@ function confirmPopup(message) {
   const controls = Array.from(popupEl.querySelectorAll('[data-popup]'));
   const resolveControl = popupEl.querySelector('[data-popup="resolve"]');
   const popupInstance = new Gmodal(popupEl, {
-    closeBackdrop: false
+    closeBackdrop: false,
+    scrollbarGutter: true
   });
   popupInstance.element.addEventListener('gmodal:open', () => {
     resolveControl.focus();
   });
-
 
   popupBody.textContent = message;
   popupInstance.open();
@@ -71,6 +71,5 @@ function confirmPopup(message) {
     popupInstance.element.addEventListener('gmodal:close', closePopup);
   });
 }
-
 
 export default confirmPopup;
