@@ -6,8 +6,11 @@
   animation: 0.3s ease-in-out both slideIn;
 }
 
+html {
+  scrollbar-gutter: stable;
+}
+
 .options {
-  overflow-y: scroll;
   background-color: var(--options-background);
   color: var(--theme-text-color);
 
