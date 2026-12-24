@@ -35,7 +35,7 @@
     "message": "الإشارات المرجعية"
   },
   "search_browser_default": {
-    "message": "الافتراضي في المتصفح"
+    "message": "افتراضي المتصفح"
   },
   "placeholder_input_title": {
     "message": "أدخل عنوان الإشارة المرجعية"
@@ -159,10 +159,10 @@
     "message": "تعذر العثور على المجلد بالمعرّف. ربما لم تتم مزامنة الإشارات المرجعية"
   },
   "notice_reset_default_settings": {
-    "message": "تمت إعادة تعيين الإعدادات المحلية الافتراضية"
+    "message": "تمت إعادة الإعدادات المحلية إلى القيم الافتراضية"
   },
   "notice_sync_settings_cleared": {
-    "message": "تم مسح مزامنة البيانات"
+    "message": "تم مسح البيانات المتزامنة"
   },
   "notice_bg_image_updated": {
     "message": "تم تغيير صورة الخلفية"
@@ -265,7 +265,7 @@
     "message": "تشويه"
   },
   "background_effect_none": {
-    "message": "بلا"
+    "message": "بدون"
   },
   "choose_file": {
     "message": "صورة أو فيديو"
@@ -415,7 +415,7 @@
     "message": "عنوان URL غير صالح"
   },
   "thumbnails_update_delay": {
-    "message": "المهلة قبل إنشاء الصورة المصغرة"
+    "message": "مدة الانتظار قبل إنشاء الصورة المصغرة"
   },
   "thumbnails_update_delay_note": {
     "message": "قد يفيد ذلك عندما يستغرق تحميل محتوى الصفحة وقتًا طويلًا. كلما طالت المهلة، طال الانتظار"
@@ -475,7 +475,7 @@
     "message": "تم تحديث الإضافة"
   },
   "whats_new": {
-    "message": "الجديد"
+    "message": "ما الجديد"
   },
   "search_autofocus": {
     "message": "التركيز على شريط البحث"
@@ -552,13 +552,13 @@
     }
   },
   "history_back": {
-    "message": "الرجوع في السجل"
+    "message": "رجوع"
   },
   "incognito_access_note": {
     "message": "يجب السماح للإضافة بالعمل في الوضع الخاص"
   },
   "notice_host_permissions": {
-    "message": "لإنشاء صور مصغرة للمواقع، يلزم إذن من المستخدم ليتمكن الامتداد من الوصول إلى المواقع"
+    "message": "لإنشاء صور مصغرة للمواقع، يلزم إذن من المستخدم لتتمكن الإضافة من الوصول إلى المواقع"
   },
   "learn_more": {
     "message": "اعرف المزيد"
