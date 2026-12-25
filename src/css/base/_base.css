@@ -12,6 +12,10 @@ input[type="text"]:focus::placeholder {
   color: var(--input-placeholder-focus-color);
 }
 
+html {
+  interpolate-size: allow-keywords;
+}
+
 body {
   margin: 0;
   line-height: var(--line-height);
