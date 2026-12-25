@@ -26,6 +26,7 @@ import {
   $unescapeHtml,
   asyncLoadComponents,
   $notifications,
+  setDocumentLocale,
   checkClipboardImage
 } from './utils';
 import ImageDB from './api/imageDB';
@@ -55,12 +56,7 @@ let modalApi;
 let generateThumbsBtn = null;
 
 async function init() {
-  // Set lang attr
-  // Replacement underscore on the dash because underscore is not a valid language subtag
-  document.documentElement.setAttribute(
-    'lang',
-    browser.i18n.getMessage('@@ui_locale').replace('_', '-')
-  );
+  setDocumentLocale();
 
   window.addEventListener('resize', () => UI.calculateStyles());
   window.addEventListener('popstate', handlePopstate);

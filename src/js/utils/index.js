@@ -1,5 +1,11 @@
 import { FIREFOX_BROWSER } from '../constants';
 
+export function setDocumentLocale() {
+  const html = document.documentElement;
+  html.lang = browser.i18n.getMessage('@@ui_locale').replaceAll('_', '-');
+  html.dir = browser.i18n.getMessage('@@bidi_dir');
+}
+
 /**
  * Creates a new DOM element with the specified tag, attributes, and children.
  *

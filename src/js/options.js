@@ -10,6 +10,7 @@ import confirmPopup from './plugins/confirmPopup.js';
 import { getFolders } from './api/bookmark';
 import {
   $notifications,
+  setDocumentLocale,
   $resizeThumbnail,
   $trigger,
   getVideoPoster
@@ -31,12 +32,7 @@ let tabsSliderInstance = null;
 let backgroundImage = null;
 
 async function init() {
-  // Set lang attr
-  // Replacement underscore on the dash because underscore is not a valid language subtag
-  document.documentElement.setAttribute(
-    'lang',
-    browser.i18n.getMessage('@@ui_locale').replace('_', '-')
-  );
+  setDocumentLocale();
 
   window.settings.innerHTML = displaySettings(settingsList);
 
