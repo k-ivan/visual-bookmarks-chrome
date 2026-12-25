@@ -504,6 +504,9 @@
   "remove_thumbnail": {
     "message": "刪除縮圖"
   },
+  "snow_tooltip": {
+    "message": "切換降雪模式"
+  },
   "thumbnails_update": {
     "message": "縮圖更新"
   },

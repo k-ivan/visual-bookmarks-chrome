@@ -504,6 +504,9 @@
   "remove_thumbnail": {
     "message": "Удалить миниатюру"
   },
+  "snow_tooltip": {
+    "message": "Переключить режим снегопада"
+  },
   "thumbnails_update": {
     "message": "Обновление миниатюр"
   },

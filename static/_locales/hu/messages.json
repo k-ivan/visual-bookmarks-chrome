@@ -504,6 +504,9 @@
   "remove_thumbnail": {
     "message": "Távolítsa el az indexképet"
   },
+  "snow_tooltip": {
+    "message": "Havazási mód váltása"
+  },
   "thumbnails_update": {
     "message": "Miniatűrök frissítése"
   },

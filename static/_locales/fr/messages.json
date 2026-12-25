@@ -504,6 +504,9 @@
   "remove_thumbnail": {
     "message": "Effacer la vignette"
   },
+  "snow_tooltip": {
+    "message": "Changer le mode de chute de neige"
+  },
   "thumbnails_update": {
     "message": "Mise à jour des vignettes"
   },

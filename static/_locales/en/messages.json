@@ -504,6 +504,9 @@
   "remove_thumbnail": {
     "message": "Remove thumbnail"
   },
+  "snow_tooltip": {
+    "message": "Switch snowfall mode"
+  },
   "thumbnails_update": {
     "message": "Thumbnails update"
   },

@@ -504,6 +504,9 @@
   "remove_thumbnail": {
     "message": "Usuń miniaturę"
   },
+  "snow_tooltip": {
+    "message": "Zmień tryb opadów śniegu"
+  },
   "thumbnails_update": {
     "message": "Aktualizacja miniatur"
   },

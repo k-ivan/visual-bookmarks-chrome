@@ -504,6 +504,9 @@
   "remove_thumbnail": {
     "message": "إزالة الصورة المصغرة"
   },
+  "snow_tooltip": {
+    "message": "تغيير وضع تساقط الثلوج"
+  },
   "thumbnails_update": {
     "message": "تحديث الصور المصغرة"
   },

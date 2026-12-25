@@ -117,6 +117,70 @@ body {
 .let-it-snow-btn {
   position: relative;
 
+  --on: var(--color-primary);
+  --off: rgb(255 255 255 / .22);
+  --a-color: var(--off);
+  --b-color: var(--off);
+  --c-color: var(--off);
+
+  &::before {
+    --gap: 24deg;
+    --step: calc(360deg / 3);
+    --arc: calc(var(--step) - var(--gap));
+
+    content: "";
+    position: absolute;
+    inset: -4px;
+    border-radius: 50%;
+    background: conic-gradient(
+      from calc(var(--gap) / 2),
+      var(--a-color) 0 var(--arc),
+      transparent 0 var(--step),
+      var(--b-color) 0 calc(var(--step) + var(--arc)),
+      transparent 0 calc(var(--step) * 2),
+      var(--c-color) 0 calc(var(--step) * 2 + var(--arc)),
+      transparent 0
+    );
+    mask: radial-gradient(farthest-side,
+      transparent calc(100% - 2.5px), #000 calc(100% - 2px));
+    pointer-events: none;
+  }
+
+  &[data-level="0"]::before {
+    opacity: 0;
+  }
+  &[data-level="1"] {
+    --a-color: var(--on);
+  }
+  &[data-level="2"] {
+    --a-color: var(--on);
+    --b-color: var(--on);
+  }
+  &[data-level="3"] {
+    --a-color: var(--on);
+    --b-color: var(--on);
+    --c-color: var(--on);
+  }
+
+  & .snow-hint {
+    position: absolute;
+    top: 50%;
+    left: calc(100% + 5px);
+    padding: 5px 9px;
+    transform: translateY(-50%);
+    font-size: 12px;
+    white-space: nowrap;
+    color: #fff;
+    background: rgb(33 33 33 / 50%);
+    border-radius: var(--base-radius);
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 150ms;
+  }
+  &:is(:hover, :focus-visible):enabled .snow-hint {
+    opacity: 1;
+  }
+
   & svg {
     stroke: #fff;
   }
