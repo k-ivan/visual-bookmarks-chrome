@@ -113,7 +113,7 @@
 .toast__btn {
   align-self: flex-start;
   flex-shrink: 0;
-  margin-left: auto;
+  margin-inline-start: auto;
   width: 2.25rem;
   height: 2.25rem;
   padding: 0;
