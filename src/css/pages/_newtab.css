@@ -44,7 +44,7 @@ body {
   opacity: 0.3;
   transition: opacity 3s linear;
   &:hover,
-  &:focus {
+  &:focus-within {
     transition: opacity 0.3s linear;
     opacity: 1;
   }
