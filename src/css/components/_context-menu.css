@@ -19,8 +19,7 @@
 }
 
 .context-menu__item--divider {
-  margin-top: 7px;
-  margin-bottom: 7px;
+  margin-block: 7px;
   height: 1px;
   background-color: var(--context-menu-divider);
 }
@@ -28,6 +27,7 @@
 .context-menu__link {
   display: flex;
   align-items: center;
+  gap: 10px;
   font-size: 0.9em;
   padding: 5px 15px;
   color: var(--context-menu-color);
@@ -51,7 +51,6 @@
   display: inline-flex;
   width: 18px;
   height: 18px;
-  margin-right: 10px;
   color: var(--context-menu-color);
   & svg {
     width: 100%;

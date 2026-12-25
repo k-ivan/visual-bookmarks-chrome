@@ -4,15 +4,15 @@
 :host {
   --vb-services-radius: 12px;
   --vb-popup-radius: var(--vb-services-radius);
-  --vb-popup-left: auto;
-  --vb-popup-right: -5px;
+  --vb-popup-inline-start: auto;
+  --vb-popup-inline-end: -5px;
   --vb-popup-y: calc(100% + 10px);
   --vb-popup-btn-radius: 50%;
 
   position: fixed;
   z-index: 1010;
   top: 12px;
-  right: 20px;
+  inset-inline-end: 20px;
 
   & * {
     box-sizing: border-box;
@@ -64,7 +64,7 @@
   content: "";
   position: absolute;
   top: -5px;
-  right: 14px;
+  inset-inline-end: 14px;
   width: 10px;
   height: 10px;
   transform: rotate(45deg);
@@ -176,8 +176,8 @@
 .item-remove {
   display: none;
   position: absolute;
-  top: -7px;
-  right: -7px;
+  inset-block-start: -7px;
+  inset-inline-end: -7px;
   width: 24px;
   height: 24px;
   line-height: 1;
@@ -224,7 +224,7 @@
 }
 .settings-close {
   position: absolute;
-  right: 10px;
+  inset-inline-end: 10px;
   top: 10px;
   width: 32px;
   height: 32px;

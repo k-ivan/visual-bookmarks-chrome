@@ -20,7 +20,8 @@ import {
   $shuffle,
   $createElement,
   $notifications,
-  $resizeThumbnail
+  $resizeThumbnail,
+  isRTL
 } from '../utils';
 import {
   DEFAULT_BOOKMARKS_FOLDER,
@@ -176,6 +177,7 @@ const Bookmarks = (() => {
       draggableSelector: '.bookmark',
       ignoreSelectors: ['.bookmark__action'],
       plugin: multiswap,
+      rtl: isRTL(),
       onDragStart({ event, draggedElement, draggingItems }) {
         container.classList.add('has-dragging');
         showDropzone(draggedElement);
@@ -642,9 +644,10 @@ const Bookmarks = (() => {
     // create notification toast
     const progressToast = renderProgressToast(bookmarksLength);
     document.body.append(progressToast);
+    const directionSign = isRTL() ? 1 : -1;
     const progressToastTween = progressToast.animate([
-      { transform: 'translate3D(-100%, 0, 0)' },
-      { transform: 'translate3D(0, 0, 0)' }
+      { transform: `translate3D(calc(100% * ${directionSign}), 0, 0)` },
+      { transform: `translate3D(0, 0, 0)` }
     ], {
       duration: 200,
       easing: 'cubic-bezier(0.4, 0, 0.2, 1)',

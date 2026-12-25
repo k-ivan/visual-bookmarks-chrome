@@ -6,6 +6,10 @@ export function setDocumentLocale() {
   html.dir = browser.i18n.getMessage('@@bidi_dir');
 }
 
+export function isRTL() {
+  return document.dir === 'rtl';
+}
+
 /**
  * Creates a new DOM element with the specified tag, attributes, and children.
  *

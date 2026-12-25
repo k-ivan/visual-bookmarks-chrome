@@ -11,6 +11,7 @@ import { getFolders } from './api/bookmark';
 import {
   $notifications,
   setDocumentLocale,
+  isRTL,
   $resizeThumbnail,
   $trigger,
   getVideoPoster
@@ -71,6 +72,7 @@ async function init() {
   const tabs = document.querySelector('.tabs');
   tabsSliderInstance = new TabsSlider(tabs, {
     draggable: false,
+    rtl: isRTL(),
     slide: parseInt(localStorage['option_tab_slide']) || 0
   });
 

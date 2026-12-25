@@ -5,6 +5,7 @@ export class DragSortify {
     draggableSelector: '[draggable]',
     draggingClass: 'dragging',
     viewTransition: false,
+    rtl: false,
     holdDelay: 800,
     ignoreSelectors: [],
     plugin: null
@@ -188,7 +189,6 @@ export class DragSortify {
         });
       };
 
-
       if (this.hasViewTransition) {
         clearTimeout(this.timer);
         this.timer = setTimeout(() => {
@@ -217,7 +217,6 @@ export class DragSortify {
     if (e.target.tagName === 'IMG') {
       e.target.draggable = false;
     }
-
 
     if (!this.options.ignoreSelectors.length) return true;
 

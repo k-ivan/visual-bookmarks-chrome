@@ -38,9 +38,7 @@ textarea {
   field-sizing: content;
   scrollbar-width: thin;
   &.is-editor {
-    font-family:
-      SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New",
-      monospace;
+    font-family: SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New",monospace;
   }
 }
 
@@ -74,7 +72,7 @@ textarea {
   cursor: pointer;
   font-weight: 500;
   text-align: left;
-  padding-left: calc(var(--switch-width) + 10px);
+  padding-inline-start: calc(var(--switch-width) + 10px);
   &::before,
   &::after {
     content: "";
@@ -86,14 +84,14 @@ textarea {
     transition: all 0.2s ease;
   }
   &::before {
-    left: 1px;
+    inset-inline-start: 1px;
     width: var(--switch-width);
     height: var(--switch-height);
     background-color: var(--switch-inactive-bar);
     border-radius: 8px;
   }
   &::after {
-    left: 0;
+    inset-inline-start: 0;
     width: var(--switch-circle-size);
     height: var(--switch-circle-size);
     background-color: var(--switch-inactive-circle);
@@ -126,16 +124,22 @@ textarea {
 
 .switch__input:checked + .switch__label::after {
   background-color: var(--switch-active-circle);
-  transform: translate(100%, -50%);
+  transform: translate(calc(100% * var(--direction-sign, 1)), -50%);
 }
 
 select,
 select.form-control {
-  padding-right: 28px;
+  --select-icon-direction: calc(100% - 5px);
+
+  padding-inline-end: 28px;
   background-image: var(--select-icon);
   background-size: 18px;
   background-repeat: no-repeat;
-  background-position: calc(100% - 5px) center;
+  background-position: var(--select-icon-direction) center;
+
+  :where([dir="rtl"]) & {
+    --select-icon-direction: calc(0% + 5px);
+  }
 }
 
 @supports not (appearance: base-select) {
@@ -157,7 +161,6 @@ select.form-control {
     border-radius: var(--input-radius);
     background-color: var(--input-bg);
     max-height: 600px;
-
 
     border: 1px solid var(--color-primary);
     width: fit-content;
@@ -214,7 +217,7 @@ select.form-control {
 
       &::checkmark {
         order: 1;
-        margin-left: auto;
+        margin-inline-start: auto;
       }
     }
   }

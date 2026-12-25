@@ -28,14 +28,11 @@
 
 .btn-group {
   display: flex;
+  gap: 10px;
 }
 
 .btn-group--full .btn {
   flex: 1;
-}
-
-.btn-group .btn + .btn {
-  margin-left: 10px;
 }
 
 .btn--clear {

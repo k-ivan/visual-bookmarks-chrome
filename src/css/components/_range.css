@@ -1,7 +1,13 @@
 .range {
+  --range-track-direction: left;
+
   display: flex;
   align-items: center;
   gap: 15px;
+
+  :where([dir="rtl"]) & {
+    --range-track-direction: right;
+  }
 }
 .range input {
   --range-track-fill: 0%;
@@ -22,6 +28,7 @@
   background-color: rgb(0 0 0 / 15%);
   background-repeat: no-repeat;
   background-size: var(--range-track-fill) 100%;
+  background-position: var(--range-track-direction) center;
   border-radius: 10px;
 }
 
@@ -46,6 +53,7 @@
   background-color: rgb(0 0 0 / 15%);
   background-repeat: no-repeat;
   background-size: var(--range-track-fill) 100%;
+  background-position: var(--range-track-direction) center;
   border-radius: 10px;
 }
 

@@ -109,6 +109,8 @@
 
 .tabs__content {
   position: relative;
+  display: flex;
+  align-items: flex-start;
   width: calc(var(--options-slider-width) * 3);
   overflow: hidden;
   background-color: var(--tabs-content-background);

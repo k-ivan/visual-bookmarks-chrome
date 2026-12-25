@@ -1,9 +1,9 @@
 :host {
   position: fixed;
   z-index: 1001;
-  right: 12px;
+  inset-inline-end: 12px;
   bottom: 20px;
-  transform: translate3d(100%, 0, 0);
+  transform: translate3d(calc(100% * var(--direction-sign, 1)), 0, 0);
   opacity: 0;
   will-change: transform;
   transition: 0.15s ease-in-out;

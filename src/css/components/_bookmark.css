@@ -37,8 +37,7 @@
   &.dropline-after::after {
     content: "";
     position: absolute;
-    top: 0;
-    bottom: 0;
+    inset-block: 0;
     width: var(--grid-gap);
     filter: contrast(2.5) drop-shadow(3px 7px 14px #fff);
   }
@@ -66,18 +65,18 @@
   }
   &.dropline-before {
     &::before {
-      left: calc((var(--grid-gap) / -2) - calc(var(--dropline-width) / 2));
+      inset-inline-start: calc((var(--grid-gap) / -2) - calc(var(--dropline-width) / 2));
     }
     &::after {
-      left: calc(var(--grid-gap) * -1);
+      inset-inline-start: calc(var(--grid-gap) * -1);
     }
   }
   &.dropline-after {
     &::before {
-      right: calc((var(--grid-gap) / -2) - calc(var(--dropline-width) / 2));
+      inset-inline-end: calc((var(--grid-gap) / -2) - calc(var(--dropline-width) / 2));
     }
     &::after {
-      right: calc(var(--grid-gap) * -1);
+      inset-inline-end: calc(var(--grid-gap) * -1);
     }
   }
 }
@@ -228,14 +227,16 @@
 }
 
 .bookmark__caption {
+  --caption-gradient-dir: left;
+
   position: relative;
   z-index: 100;
   display: flex;
   align-items: center;
   justify-content: center;
+  gap: 5px;
   height: min(35%, 30px);
-  padding-left: 7px;
-  padding-right: 7px;
+  padding-inline: 7px;
   white-space: nowrap;
   text-align: center;
   background: var(--bookmark-caption-bg);
@@ -245,22 +246,24 @@
   &::after {
     content: "";
     position: absolute;
-    top: 0;
-    bottom: 0;
-    right: 0;
+    inset-block: 0;
+    inset-inline-end: 0;
     width: 50px;
     background:
       linear-gradient(
-        to left,
+        to var(--caption-gradient-dir),
         var(--bookmark-caption-bg) 20%,
         var(--bookmark-caption-after-transparent) 100%
       );
+  }
+
+  :where([dir="rtl"]) &::after {
+    --caption-gradient-dir: right;
   }
 }
 
 .bookmark__favicon {
   flex-shrink: 0;
-  margin-right: 5px;
 }
 
 .bookmark__title {
@@ -274,10 +277,7 @@
 
 .bookmark__overlay {
   position: absolute;
-  top: 0;
-  right: 0;
-  bottom: 0;
-  left: 0;
+  inset: 0;
   z-index: 999;
   background: var(--bookmark-overlay-bg);
   border-radius: inherit;
@@ -289,8 +289,7 @@
   position: absolute;
   top: 0;
   bottom: min(35%, 30px);
-  left: 0;
-  right: 0;
+  inset-inline: 0;
   padding: var(--bookmark-dropzone-outline-width);
   outline: var(--bookmark-dropzone-outline);
   outline-offset: calc(var(--bookmark-dropzone-outline-width) * -1);

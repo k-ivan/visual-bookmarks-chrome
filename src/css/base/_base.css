@@ -89,7 +89,7 @@ video {
 
 @keyframes slideIn {
   from {
-    transform: translateX(100%);
+    transform: translateX(calc(100% * var(--direction-sign, 1)));
   }
 
   to {
@@ -103,6 +103,6 @@ video {
   }
 
   to {
-    transform: translateX(100%);
+    transform: translateX(calc(100% * var(--direction-sign, 1)));
   }
 }

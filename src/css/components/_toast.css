@@ -13,15 +13,13 @@
     &.toast-container--bottom-right,
     &.toast-container--top-left,
     &.toast-container--top-right {
-      left: 0;
-      right: 0;
+      inset-inline: 0;
     }
   }
 
   &.toast-container--top,
   &.toast-container--bottom {
-    left: 0;
-    right: 0;
+    inset-inline: 0;
     margin: auto;
   }
   &.toast-container--top {
@@ -32,19 +30,19 @@
   }
   &.toast-container--top-left {
     top: 20px;
-    left: 20px;
+    inset-inline-start: 20px;
   }
   &.toast-container--bottom-left {
     bottom: 20px;
-    left: 20px;
+    inset-inline-start: 20px;
   }
   &.toast-container--top-right {
     top: 20px;
-    right: 20px;
+    inset-inline-end: 20px;
   }
   &.toast-container--bottom-right {
     bottom: 20px;
-    right: 20px;
+    inset-inline-end: 20px;
   }
 }
 
@@ -69,7 +67,7 @@
   &.toast--progress::after {
     content: "";
     position: absolute;
-    left: -100%;
+    inset-inline-start: -100%;
     width: 100%;
     bottom: 0;
     height: 3px;
@@ -83,7 +81,7 @@
     translate: 0;
   }
   to {
-    translate: 100%;
+    translate: calc(100% * var(--direction-sign, 1));
   }
 }
 

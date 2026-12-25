@@ -138,6 +138,13 @@
   --vb-services-skeleton-background: #ddd;
 
   color-scheme: light;
+
+
+  --direction-sign: 1;
+}
+
+:root[dir="rtl"] {
+  --direction-sign: -1;
 }
 
 .dark {

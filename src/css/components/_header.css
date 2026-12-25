@@ -24,11 +24,12 @@
 .header__engine {
   --vb-popup-y: calc(100% + 10px);
   --vb-popup-shadow: 0 0 0 1px rgb(0 0 0 / 10%);
+  --vb-popup-inline-start: 0;
+  --vb-popup-inline-end: auto;
 
   position: absolute;
-  left: 5px;
-  top: 5px;
-  bottom: 5px;
+  inset-block: 5px;
+  inset-inline-start: 5px;
 }
 
 .header__engine-button {
@@ -50,6 +51,7 @@
   background-color: rgb(255 255 255 / 25%);
 }
 
+/* TODO move arrow to the vb-popup */
 .header__engine-content {
   padding: 10px;
   width: max-content;
@@ -57,8 +59,8 @@
   &::before {
     content: "";
     position: absolute;
-    top: -4px;
-    left: 17px;
+    inset-block-start: -4px;
+    inset-inline-start: 17px;
     width: 8px;
     height: 8px;
     transform: rotate(45deg);
@@ -120,11 +122,14 @@
 
 .search-actions {
   position: absolute;
-  top: 0;
-  bottom: 0;
-  right: 0;
+  inset-block: 0;
+  inset-inline-end: 0;
   display: flex;
-  gap: 5px;
+  gap: 3px;
+
+  & > button {
+    padding: 0 6px;
+  }
 }
 
 .search-button {
@@ -150,9 +155,9 @@
     content: attr(data-tooltip);
     position: absolute;
     z-index: 1000;
+    top: calc(100% + 3px);
     left: 50%;
     transform: translateX(-50%);
-    top: calc(100% + 3px);
     padding: 6px 12px;
     width: 170px;
     font-size: 12px;
@@ -185,8 +190,7 @@
   position: absolute;
   z-index: 100;
   top: calc(100% + 10px);
-  left: 0;
-  right: 0;
+  inset-inline: 0;
   padding: 5px;
   background-color: var(--theme-background-2);
   border-radius: var(--base-radius);
@@ -254,11 +258,11 @@
 }
 
 .header input {
-  padding-left: 55px;
-  padding-right: 70px;
+  padding-inline-start: 55px;
+  padding-inline-end: 70px;
 
   &.lg-offset {
-    padding-right: 106px;
+    padding-inline-end: 106px;
   }
 }
 

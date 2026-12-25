@@ -6,10 +6,7 @@ body.gmodal-open {
 
 .gmodal-backdrop {
   position: fixed;
-  left: 0;
-  top: 0;
-  right: 0;
-  bottom: 0;
+  inset: 0;
   z-index: 9998;
   background: rgb(21 21 21 / 75%);
   &.has-animate {
@@ -25,10 +22,7 @@ body.gmodal-open {
 .gmodal {
   display: none;
   position: fixed;
-  left: 0;
-  top: 0;
-  right: 0;
-  bottom: 0;
+  inset: 0;
   z-index: 99999;
   overflow-y: auto;
   scrollbar-width: thin;
@@ -67,8 +61,7 @@ body.gmodal-open {
   max-width: 400px;
   min-height: auto;
   margin: 30px auto;
-  padding-left: 15px;
-  padding-right: 15px;
+  padding-inline: 15px;
   &.has-center {
     display: flex;
     align-items: center;
@@ -92,8 +85,7 @@ body.gmodal-open {
     width: 100%;
     margin: 30px auto;
     min-height: auto;
-    padding-left: 15px;
-    padding-right: 15px;
+    padding-inline: 15px;
     &.has-center {
       display: flex;
       align-items: center;
@@ -153,8 +145,8 @@ body.gmodal-open {
 
 .gmodal__close {
   position: absolute;
-  right: 10px;
   top: 10px;
+  inset-inline-end: 10px;
   display: inline-flex;
   justify-content: center;
   align-items: center;
@@ -247,7 +239,7 @@ body.gmodal-open {
 .gmodal__custom-reset {
   position: absolute;
   top: 7px;
-  right: 7px;
+  inset-inline-end: 7px;
   width: 30px;
   height: 30px;
   display: flex;

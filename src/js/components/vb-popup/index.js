@@ -112,15 +112,19 @@ class VbPopup extends HTMLElement {
   show() {
     if (this.isActive || this.isTransition) return false;
 
-    this.popupContent.classList.remove('is-below', 'is-above');
+    // is-above anchors the popup's top edge below the host.
+    this.popupContent.classList.remove('is-below');
+    this.popupContent.classList.add('is-above');
     this.popupContent.style.display = 'block';
 
-    const { top, height } = this.popupTriger.getBoundingClientRect();
-    const posYClass = (top + height + this.popupContent.offsetHeight > window.innerHeight)
-      ? 'is-below'
-      : 'is-above';
+    const { top, bottom } = this.getBoundingClientRect();
+    const spaceAbove = top;
+    const spaceBelow = window.innerHeight - bottom;
+    const gap = this.popupContent.offsetTop - this.clientHeight;
 
-    this.popupContent.classList.add(posYClass);
+    if (this.popupContent.offsetHeight + gap > spaceBelow && spaceAbove > spaceBelow) {
+      this.popupContent.classList.replace('is-above', 'is-below');
+    }
 
     this.transitionEnd(() => {
       this.isTransition = false;

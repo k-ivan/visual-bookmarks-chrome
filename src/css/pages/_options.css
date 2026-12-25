@@ -27,8 +27,7 @@ html {
   grid-template-columns: 100%;
   grid-template-rows: 1fr auto;
   min-height: 100vh;
-  padding-right: 10px;
-  padding-left: 10px;
+  padding-inline: 10px;
 }
 
 .settings-container {
@@ -47,7 +46,7 @@ html {
 
 .info-btn {
   position: fixed;
-  left: 15px;
+  inset-inline-start: 15px;
   top: 15px;
   display: flex;
   align-items: center;
@@ -150,7 +149,7 @@ dl {
     width: 50%;
   }
   .tbl__setting {
-    text-align: right;
+    text-align: end;
   }
 }
 
@@ -160,22 +159,6 @@ dl {
   & small {
     display: block;
   }
-}
-
-.tbl__sub {
-  display: flex;
-  align-items: center;
-}
-
-.tbl__sub .range {
-  flex-grow: 1;
-  flex-shrink: 1;
-  margin-right: 15px;
-}
-
-.tbl__sub :not(input) {
-  min-width: 40px;
-  text-align: center;
 }
 
 .inline-middle {
@@ -206,7 +189,7 @@ p {
 
 ul {
   margin-top: 0;
-  padding-left: 30px;
+  padding-inline-start: 30px;
 }
 
 li:not(:last-child) {
@@ -261,7 +244,6 @@ pre {
 }
 
 hr {
-  margin-top: 20px;
-  margin-bottom: 20px;
+  margin-block: 20px;
   border: 1px solid var(--modal-footer-border-color);
 }

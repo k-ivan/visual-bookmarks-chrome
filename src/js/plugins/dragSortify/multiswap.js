@@ -1,10 +1,6 @@
 const DROPLINE = {
-  before: 'BEFORE',
-  after: 'AFTER',
-  class: {
-    before: 'dropline-before',
-    after: 'dropline-after'
-  }
+  before: 'dropline-before',
+  after: 'dropline-after'
 };
 
 const DROPZONE_CLASSNAME = '.dropzone-bookmark';
@@ -20,8 +16,14 @@ export function multiswap(dnd) {
   let lastTarget = null;
   let items = [];
 
+  function isDropBefore(card, clientX) {
+    const { left, width } = card.getBoundingClientRect();
+    const centerX = left + width / 2;
+    return dnd.options.rtl ? clientX >= centerX : clientX <= centerX;
+  }
+
   function hideDropLine(el) {
-    el?.classList?.remove(DROPLINE.class.before, DROPLINE.class.after);
+    el?.classList?.remove(DROPLINE.before, DROPLINE.after);
   }
 
   function activateDropZone(dropZone) {
@@ -109,9 +111,6 @@ export function multiswap(dnd) {
       if (closestCard && closestCard !== draggedElement) {
         closestCard.classList.add(HOVER_CLASSNAME);
 
-        const rect = closestCard.getBoundingClientRect();
-        const xRatio = (e.clientX - rect.left) / rect.width;
-
         // obtain the indices of the cards
         const draggedIndex = items.indexOf(draggedElement);
         const targetIndex = items.indexOf(closestCard);
@@ -120,38 +119,24 @@ export function multiswap(dnd) {
         let isInvalidAfter = false;
 
         if (draggingCards.length > 1) {
-          const leftIndex = items.indexOf(draggingCards.at(0));
-          const rightIndex = items.indexOf(draggingCards.at(-1));
+          const firstIndex = items.indexOf(draggingCards.at(0));
+          const lastIndex = items.indexOf(draggingCards.at(-1));
 
           if (draggingCards.includes(closestCard)) {
             return;
           }
 
-          isInvalidBefore = targetIndex === leftIndex + draggingCards.length;
-          isInvalidAfter = targetIndex === rightIndex - draggingCards.length;
+          isInvalidBefore = targetIndex === firstIndex + draggingCards.length;
+          isInvalidAfter = targetIndex === lastIndex - draggingCards.length;
         } else {
           // check if the order will change
           isInvalidBefore = targetIndex === draggedIndex + 1;
           isInvalidAfter = targetIndex === draggedIndex - 1;
         }
 
-        let position = null;
-        if (xRatio <= 0.5 && !isInvalidBefore) {
-          position = DROPLINE.before;
-        } else if (xRatio > 0.5 && !isInvalidAfter) {
-          position = DROPLINE.after;
-        }
-
-        // apply the highlight
-        if (position === DROPLINE.before) {
-          closestCard.classList.remove(DROPLINE.class.after);
-          closestCard.classList.add(DROPLINE.class.before);
-        } else if (position === DROPLINE.after) {
-          closestCard.classList.remove(DROPLINE.class.before);
-          closestCard.classList.add(DROPLINE.class.after);
-        } else {
-          hideDropLine(closestCard);
-        }
+        const before = isDropBefore(closestCard, e.clientX);
+        closestCard.classList.toggle(DROPLINE.before, before && !isInvalidBefore);
+        closestCard.classList.toggle(DROPLINE.after, !before && !isInvalidAfter);
 
         lastTarget = closestCard;
       } else {
@@ -185,20 +170,11 @@ export function multiswap(dnd) {
 
         deactivateDropZone();
       } else if (closestCard && !draggingCards.includes(closestCard)) {
-        const cardRect = closestCard.getBoundingClientRect();
-        const insertBefore = e.clientX < cardRect.left + cardRect.width / 2;
+        const reference = isDropBefore(closestCard, e.clientX)
+          ? closestCard
+          : closestCard.nextSibling;
 
-        // remove all draggable cards from their current positions
-        // draggingCards.forEach((item) => item.remove());
-
-        // insert them into the new location
-        if (insertBefore) {
-          draggingCards.forEach((item) => dnd.el.insertBefore(item, closestCard));
-        } else {
-          const nextSibling = closestCard.nextSibling;
-          draggingCards.forEach((item) => dnd.el.insertBefore(item, nextSibling));
-        }
-
+        draggingCards.forEach((item) => dnd.el.insertBefore(item, reference));
         dnd.options?.onUpdate?.(e);
         // if (dnd.options.viewTransition && document.startViewTransition) {
         //   const a = draggingCards.map(card => {
